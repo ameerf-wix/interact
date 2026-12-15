@@ -1,4 +1,4 @@
-import { InteractCache, InteractConfig, Effect, Interaction, ViewEnterParams, IInteractionController, InteractPlugin, ReducedMotionPolicy, InteractPluginOptions } from '../types';
+import { InteractCache, InteractConfig, Effect, Interaction, ViewEnterParams, IInteractionController, InteractPlugin, ReducedMotionPolicy, InteractPluginOptions, InteractPluginSchema } from '../types';
 import { registerEffects, getRegisteredEffect, Sequence } from '@wix/motion';
 import type { SequenceOptions, AnimationGroupArgs } from '@wix/motion';
 type InteractInitOptions = {
@@ -33,6 +33,7 @@ export declare class Interact {
     static elementSequenceMap: WeakMap<HTMLElement, Set<Sequence>>;
     private static plugins;
     private static pluginDefers;
+    private static pluginSchemas;
     /** Released defer names: `name` (every key) or `name::key` (a single key). */
     static _released: Set<string>;
     constructor();
@@ -70,6 +71,9 @@ export declare class Interact {
      *
      * With `options.defer`, the plugin — and every interaction carrying its field, on itself or on
      * one of its effects or sequences — is deferred until each named event is released via `Interact.ready()`.
+     *
+     * The schema of the plugin's value — `options.schema`, else the plugin's own `schema` — is kept
+     * for static validation (see `getPluginSchema()`); Interact itself never reads it.
      */
     static use(name: string, plugin: InteractPlugin, options?: InteractPluginOptions): void;
     /**
@@ -79,6 +83,11 @@ export declare class Interact {
     static ready(name: string, key?: string): void;
     static _isPluginReleased(pluginName: string, key: string): boolean;
     static getPlugin(name: string): InteractPlugin | undefined;
+    /**
+     * The JSON Schema of the `$<name>` value of the plugin registered under `name`, if it has one —
+     * read by `@wix/interact-validate` to validate plugin values.
+     */
+    static getPluginSchema(name: string): InteractPluginSchema | undefined;
     static getPluginsNames(): Set<string>;
     static getSequence(cacheKey: string, sequenceOptions: SequenceOptions, animationGroupArgs: AnimationGroupArgs[]): Sequence;
     static addToSequence(cacheKey: string, animationGroupArgs: AnimationGroupArgs[], indices: number[]): boolean;

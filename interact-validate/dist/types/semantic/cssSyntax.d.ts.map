@@ -1,0 +1,1 @@
+{"version":3,"file":"cssSyntax.d.ts","sourceRoot":"","sources":["../../../src/semantic/cssSyntax.ts"],"names":[],"mappings":"AAAA,OAAO,KAAK,EAAE,IAAI,EAAE,aAAa,EAAE,SAAS,EAAE,cAAc,EAAE,MAAM,UAAU,CAAC;AA4B/E,wBAAgB,qBAAqB,CAAC,IAAI,EAAE,IAAI,EAAE,MAAM,EAAE,SAAS,GAAG,aAAa,EAAE,CA6BpF;AAGD,wBAAgB,iBAAiB,CAAC,IAAI,EAAE,IAAI,EAAE,WAAW,EAAE,cAAc,GAAG,aAAa,EAAE,CAe1F"}

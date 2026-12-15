@@ -4,5 +4,5 @@ export type { Condition, SequenceOptionsConfig, SequenceConfig, SequenceConfigRe
 export type { IInteractionController, IInteractElement } from './controller';
 export type { GenerateOptions } from './css';
 export type { InteractOptions } from './handlers';
-export type { InteractPlugin, InteractPluginContext, InteractPluginCleanup, InteractPluginOptions, InteractPluginConfigMap, InteractPluginStyleContext, InteractPluginStyleGenerator, InteractPluginStyles, PluginFields, } from './plugins';
+export type { InteractPlugin, InteractPluginContext, InteractPluginCleanup, InteractPluginOptions, InteractPluginSchema, InteractPluginConfigMap, InteractPluginStyleContext, InteractPluginStyleGenerator, InteractPluginStyles, PluginFields, } from './plugins';
 //# sourceMappingURL=external.d.ts.map

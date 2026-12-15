@@ -1,0 +1,2 @@
+"use strict";Object.defineProperty(exports,Symbol.toStringTag,{value:"Module"});const l=require("react"),g=require("./index.js");function S(r,t={}){const[i,u]=l.useState(null),s=JSON.stringify(t,(n,e)=>typeof e=="function"?e.name:e),{bidiResolver:c,onSplit:o,segmenter:f}=t,a=typeof t.ignore=="function"?t.ignore:null;return l.useEffect(()=>{const n=r.current;if(!n)return;const e=g.splitText(n,t);return u(e),()=>{e.revert(),u(null)}},[r,s,c,o,f,a]),i}exports.useSplitText=S;
+//# sourceMappingURL=react.js.map

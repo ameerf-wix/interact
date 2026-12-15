@@ -5,7 +5,15 @@ export declare const registerCanvasEffects: (definitions: Record<string, CanvasE
 type PluginContext = {
     root: HTMLElement;
 };
-export declare const createCanvasPlugin: (manager?: ContextManager) => (value: unknown, { root }: PluginContext) => void | (() => void) | Promise<void>;
-export declare const canvasPlugin: (value: unknown, { root }: PluginContext) => void | (() => void) | Promise<void>;
+export declare const createCanvasPlugin: (manager?: ContextManager) => ((value: unknown, { root }: PluginContext) => void | (() => void) | Promise<void>) & {
+    schema: {
+        [keyword: string]: unknown;
+    };
+};
+export declare const canvasPlugin: ((value: unknown, { root }: PluginContext) => void | (() => void) | Promise<void>) & {
+    schema: {
+        [keyword: string]: unknown;
+    };
+};
 export {};
 //# sourceMappingURL=plugin.d.ts.map

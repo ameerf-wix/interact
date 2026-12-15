@@ -1,0 +1,1 @@
+{"version":3,"file":"useSplitText.d.ts","sourceRoot":"","sources":["../../../src/react/useSplitText.ts"],"names":[],"mappings":"AAAA,OAAO,EAAuB,KAAK,SAAS,EAAE,MAAM,OAAO,CAAC;AAE5D,OAAO,KAAK,EAAE,gBAAgB,EAAE,eAAe,EAAE,MAAM,UAAU,CAAC;AAElE;;;GAGG;AACH,wBAAgB,YAAY,CAC1B,GAAG,EAAE,SAAS,CAAC,WAAW,GAAG,IAAI,CAAC,EAClC,OAAO,GAAE,gBAAqB,GAC7B,eAAe,GAAG,IAAI,CA0BxB"}

@@ -121,10 +121,10 @@ class ce {
     });
   }
 }
-const Pt = (e) => e, On = (e) => 1 - Math.cos(e * Math.PI / 2), Mn = (e) => Math.sin(e * Math.PI / 2), Cn = (e) => -(Math.cos(Math.PI * e) - 1) / 2, Pn = (e) => e ** 2, An = (e) => 1 - (1 - e) ** 2, kn = (e) => e < 0.5 ? 2 * e ** 2 : 1 - (-2 * e + 2) ** 2 / 2, qn = (e) => e ** 3, Rn = (e) => 1 - (1 - e) ** 3, Ln = (e) => e < 0.5 ? 4 * e ** 3 : 1 - (-2 * e + 2) ** 3 / 2, Fn = (e) => e ** 4, xn = (e) => 1 - (1 - e) ** 4, Nn = (e) => e < 0.5 ? 8 * e ** 4 : 1 - (-2 * e + 2) ** 4 / 2, jn = (e) => e ** 5, Dn = (e) => 1 - (1 - e) ** 5, zn = (e) => e < 0.5 ? 16 * e ** 5 : 1 - (-2 * e + 2) ** 5 / 2, Hn = (e) => e === 0 ? 0 : 2 ** (10 * e - 10), Gn = (e) => e === 1 ? 1 : 1 - 2 ** (-10 * e), Wn = (e) => e === 0 ? 0 : e === 1 ? 1 : e < 0.5 ? 2 ** (20 * e - 10) / 2 : (2 - 2 ** (-20 * e + 10)) / 2, Vn = (e) => 1 - Math.sqrt(1 - e ** 2), Bn = (e) => Math.sqrt(1 - (e - 1) ** 2), Yn = (e) => e < 0.5 ? (1 - Math.sqrt(1 - 4 * e ** 2)) / 2 : (Math.sqrt(-(2 * e - 3) * (2 * e - 1)) + 1) / 2, Un = (e) => 2.70158 * e ** 3 - 1.70158 * e ** 2, Kn = (e) => 1 + 2.70158 * (e - 1) ** 3 + 1.70158 * (e - 1) ** 2, Xn = (e, t = 1.70158 * 1.525) => e < 0.5 ? (2 * e) ** 2 * ((t + 1) * 2 * e - t) / 2 : ((2 * e - 2) ** 2 * ((t + 1) * (e * 2 - 2) + t) + 2) / 2, ct = {
+const Pt = (e) => e, Mn = (e) => 1 - Math.cos(e * Math.PI / 2), On = (e) => Math.sin(e * Math.PI / 2), Cn = (e) => -(Math.cos(Math.PI * e) - 1) / 2, Pn = (e) => e ** 2, An = (e) => 1 - (1 - e) ** 2, kn = (e) => e < 0.5 ? 2 * e ** 2 : 1 - (-2 * e + 2) ** 2 / 2, qn = (e) => e ** 3, Rn = (e) => 1 - (1 - e) ** 3, Ln = (e) => e < 0.5 ? 4 * e ** 3 : 1 - (-2 * e + 2) ** 3 / 2, Fn = (e) => e ** 4, xn = (e) => 1 - (1 - e) ** 4, Nn = (e) => e < 0.5 ? 8 * e ** 4 : 1 - (-2 * e + 2) ** 4 / 2, jn = (e) => e ** 5, Dn = (e) => 1 - (1 - e) ** 5, zn = (e) => e < 0.5 ? 16 * e ** 5 : 1 - (-2 * e + 2) ** 5 / 2, Hn = (e) => e === 0 ? 0 : 2 ** (10 * e - 10), Gn = (e) => e === 1 ? 1 : 1 - 2 ** (-10 * e), Wn = (e) => e === 0 ? 0 : e === 1 ? 1 : e < 0.5 ? 2 ** (20 * e - 10) / 2 : (2 - 2 ** (-20 * e + 10)) / 2, Vn = (e) => 1 - Math.sqrt(1 - e ** 2), Bn = (e) => Math.sqrt(1 - (e - 1) ** 2), Yn = (e) => e < 0.5 ? (1 - Math.sqrt(1 - 4 * e ** 2)) / 2 : (Math.sqrt(-(2 * e - 3) * (2 * e - 1)) + 1) / 2, Un = (e) => 2.70158 * e ** 3 - 1.70158 * e ** 2, Kn = (e) => 1 + 2.70158 * (e - 1) ** 3 + 1.70158 * (e - 1) ** 2, Xn = (e, t = 1.70158 * 1.525) => e < 0.5 ? (2 * e) ** 2 * ((t + 1) * 2 * e - t) / 2 : ((2 * e - 2) ** 2 * ((t + 1) * (e * 2 - 2) + t) + 2) / 2, ct = {
   linear: Pt,
-  sineIn: On,
-  sineOut: Mn,
+  sineIn: Mn,
+  sineOut: On,
   sineInOut: Cn,
   quadIn: Pn,
   quadOut: An,
@@ -157,14 +157,14 @@ const Pt = (e) => e, On = (e) => 1 - Math.cos(e * Math.PI / 2), Mn = (e) => Math
     if (m < 0) {
       const v = 2 * Math.sqrt(-m);
       let y = 0;
-      for (const E of [0, 1, 2])
+      for (const w of [0, 1, 2])
         [0, 0.25, 0.5, 0.75, 1].every((b) => {
           const I = Math.min(
             Math.max(2 * (h - 27 * a * a * b) / (p * m * v), -1),
             1
-          ), T = v * Math.cos((Math.acos(I) - E * 2 * Math.PI) / 3) - d;
+          ), T = v * Math.cos((Math.acos(I) - w * 2 * Math.PI) / 3) - d;
           return T >= -1e-6 && T <= 1.000001;
-        }) && (y = E);
+        }) && (y = w);
       const S = `(acos(clamp(-1, ${2 / (m * v)} * ${g}, 1)) - ${360 * y}deg) / 3`;
       l = `(${v} * cos(${S}) - ${d})`;
     } else {
@@ -281,9 +281,9 @@ function ns(e, t, n, s) {
     for (let y = 0; y < 8; y++) {
       const S = c(m) - p;
       if (Math.abs(S) < 1e-7) return m;
-      const E = d(m);
-      if (Math.abs(E) < 1e-6) break;
-      m -= S / E;
+      const w = d(m);
+      if (Math.abs(w) < 1e-6) break;
+      m -= S / w;
     }
     let g = 0, v = 1;
     for (m = (g + v) / 2; v - g > 1e-7; ) {
@@ -927,15 +927,15 @@ function zt(e, t, n, s, i) {
       if (f)
         A.mutate(() => {
           if (g) {
-            const { start: E, end: $ } = xt(d);
-            S.rangeStart = E, S.rangeEnd = $;
+            const { start: w, end: $ } = xt(d);
+            S.rangeStart = w, S.rangeEnd = $;
           }
           S.play();
         });
       else {
-        const { startOffset: E, endOffset: $ } = t;
+        const { startOffset: w, endOffset: $ } = t;
         A.mutate(() => {
-          const b = d.startOffset || E, I = d.endOffset || $;
+          const b = d.startOffset || w, I = d.endOffset || $;
           Object.assign(S, {
             start: {
               name: b.name,
@@ -1228,7 +1228,7 @@ const Ce = "__rm-reduce", Ut = "__rm-no-preference", _s = {
     type: "media",
     predicate: "prefers-reduced-motion: no-preference"
   }
-}, Os = /* @__PURE__ */ new Set([
+}, Ms = /* @__PURE__ */ new Set([
   "namedEffect",
   "keyframeEffect",
   "customEffect",
@@ -1275,8 +1275,8 @@ function pt(e) {
   const { iterations: n = 1 } = e;
   return t === "scrub" || !n || n === 1 / 0 ? null : { ...e, duration: 0 };
 }
-function Ms(e, t, n) {
-  const s = ([r]) => Os.has(r), { keyframeEffect: i } = n;
+function Os(e, t, n) {
+  const s = ([r]) => Ms.has(r), { keyframeEffect: i } = n;
   return {
     ...Object.fromEntries(Object.entries(e).filter((r) => !s(r))),
     ...Object.fromEntries(Object.entries(n).filter(s)),
@@ -1296,7 +1296,7 @@ function Cs(e, t, n) {
       return pt(e);
     default: {
       const s = n[t];
-      return s && ze(s) === ze(e) ? Ms(e, t, s) : pt(e);
+      return s && ze(s) === ze(e) ? Os(e, t, s) : pt(e);
     }
   }
 }
@@ -1364,8 +1364,8 @@ function Zt(e, t, n, s, i = {}) {
   }
   if (!As(d, c))
     return null;
-  const S = { ...d, key: h, conditions: p, effectId: l, triggerType: m }, E = { ...S, initial: _n(t, S) }, $ = Xt(
-    E,
+  const S = { ...d, key: h, conditions: p, effectId: l, triggerType: m }, w = { ...S, initial: _n(t, S) }, $ = Xt(
+    w,
     Pe(
       d.reducedMotionPolicy,
       i.policy,
@@ -1374,7 +1374,7 @@ function Zt(e, t, n, s, i = {}) {
     ),
     { effects: r, force: i.force, collapsesStagger: i.collapsesStagger }
   ).map((b) => vt(b, c));
-  return $.length ? { ...vt(E, c), variants: $ } : null;
+  return $.length ? { ...vt(w, c), variants: $ } : null;
 }
 function ks(e, t, n, s, i, r = {}) {
   const { sequences: o = {}, conditions: a = {} } = n, { trigger: u, conditions: f = [] } = t;
@@ -1811,7 +1811,7 @@ function ei(e, t, n, s, i, r) {
     transition: m,
     transitionProperties: g,
     initial: v
-  } = t, y = fe(d, e.configConditions, "media"), S = U(d, e.configConditions), E = [
+  } = t, y = fe(d, e.configConditions, "media"), S = U(d, e.configConditions), w = [
     {
       key: c,
       media: y,
@@ -1821,28 +1821,28 @@ function ei(e, t, n, s, i, r) {
     }
   ];
   let $ = [];
-  const { declarations: b } = E[0];
-  e.plugins && E.push(...sn("effect", t, c, y, e.plugins));
+  const { declarations: b } = w[0];
+  e.plugins && w.push(...sn("effect", t, c, y, e.plugins));
   const I = v && t.duration === 0;
   if ((h || p) && !I) {
-    const T = x(t), M = vs(null, T, s, r).filter(
+    const T = x(t), O = vs(null, T, s, r).filter(
       (_) => _.name
-    ), C = M.length ? {} : { "": [] };
-    M.forEach((_) => {
-      const O = _.part || "";
-      (C[O] ||= []).push(_);
-    }), $ = M.map((_) => ({
+    ), C = O.length ? {} : { "": [] };
+    O.forEach((_) => {
+      const M = _.part || "";
+      (C[M] ||= []).push(_);
+    }), $ = O.map((_) => ({
       name: _.name,
       keyframes: _.keyframes
     })), b.push(
-      ...M.flatMap(
-        ({ custom: _ }) => Object.entries(_ || {}).filter(([O, P]) => P !== void 0).map(([O, P]) => ({ name: O, value: P }))
+      ...O.flatMap(
+        ({ custom: _ }) => Object.entries(_ || {}).filter(([M, P]) => P !== void 0).map(([M, P]) => ({ name: M, value: P }))
       )
-    ), Object.entries(C).forEach(([_, O]) => {
+    ), Object.entries(C).forEach(([_, M]) => {
       const P = He.map((L) => ({
         _listPropertyName: L,
         name: i[L],
-        value: O.map((Re) => {
+        value: M.map((Re) => {
           const Le = Zs[L];
           return Re[Le] || Z[L];
         }).join(", ")
@@ -1851,21 +1851,21 @@ function ei(e, t, n, s, i, r) {
       );
       P.forEach(({ name: L }) => o.add(L)), f.animation = f.animation || P.length > 0;
       const de = _ ? `[data-motion-part~="${_}"]` : a;
-      _ && P.length && u.add(de), v ? (E.push({
+      _ && P.length && u.add(de), v ? (w.push({
         key: c,
         media: y,
         selectorCondition: S,
         childSelector: de,
         declarations: yt,
         selectorSuffix: ":not([data-interact-enter])"
-      }), E.push({
+      }), w.push({
         key: c,
         media: y,
         selectorCondition: S,
         childSelector: de,
         declarations: P,
         selectorSuffix: ':not([data-interact-enter="done"])'
-      })) : _ ? E.push({
+      })) : _ ? w.push({
         key: c,
         media: y,
         selectorCondition: S,
@@ -1874,11 +1874,11 @@ function ei(e, t, n, s, i, r) {
       }) : b.push(...P);
     });
   } else if (m || g) {
-    const T = Bt(t), M = Yt(t);
-    (M.length || o.has(i.transition)) && (b.push({
+    const T = Bt(t), O = Yt(t);
+    (O.length || o.has(i.transition)) && (b.push({
       name: i.transition,
-      value: M.join(", ") || Z.transition
-    }), o.add(i.transition), f.transition = !0), E.push({
+      value: O.join(", ") || Z.transition
+    }), o.add(i.transition), f.transition = !0), w.push({
       key: c,
       media: y,
       selectorCondition: S,
@@ -1887,7 +1887,7 @@ function ei(e, t, n, s, i, r) {
       declarations: T
     });
   } else
-    I && E.push({
+    I && w.push({
       key: c,
       media: y,
       selectorCondition: S,
@@ -1902,7 +1902,7 @@ function ei(e, t, n, s, i, r) {
         value: Z[T]
       }))
     );
-  return { rules: E.filter((T) => T.declarations.length), keyframes: $, wrote: f };
+  return { rules: w.filter((T) => T.declarations.length), keyframes: $, wrote: f };
 }
 function ti(e, t, n, s) {
   const i = t.namedEffect && Je(t.namedEffect.type, !1);
@@ -2020,8 +2020,8 @@ function on(e, t) {
     plugins: s,
     configIndex: i,
     collectSlots: r = !1,
-    forceReducedMotion: o = w.forceReducedMotion,
-    reducedMotionPolicy: a = w.reducedMotionPolicy
+    forceReducedMotion: o = E.forceReducedMotion,
+    reducedMotionPolicy: a = E.reducedMotionPolicy
   } = t, u = {
     config: e,
     configConditions: Kt(e.conditions),
@@ -2365,7 +2365,7 @@ function pe(e, t, n, s, i) {
     )
   }));
 }
-const St = 100, Oi = {
+const St = 100, Mi = {
   horizontal: !1,
   observeViewportEntry: !0,
   viewportRootMargin: "7% 7%",
@@ -2373,7 +2373,7 @@ const St = 100, Oi = {
   observeSourcesResize: !1,
   observeContentResize: !1
 };
-function Mi(e, t, n, s) {
+function Oi(e, t, n, s) {
   let i = 0;
   return e >= t && e <= n ? i = s ? (e - t) / s : 1 : e > n && (i = 1), i;
 }
@@ -2387,7 +2387,7 @@ function Ci() {
   };
 }
 function Pi(e) {
-  const t = un(e, Oi), n = t.root, s = t.horizontal, i = /* @__PURE__ */ new WeakMap();
+  const t = un(e, Mi), n = t.root, s = t.horizontal, i = /* @__PURE__ */ new WeakMap();
   let r = bt(n, s), o, a, u, f, c;
   const l = [], d = Ci();
   if (t.scenes = Object.values(
@@ -2408,8 +2408,8 @@ function Pi(e) {
     window.ResizeObserver && (u = new window.ResizeObserver(function(g) {
       g.forEach((v) => {
         const y = m.get(v.target), S = pe(y, n, r, s, d);
-        S.forEach((E, $) => {
-          t.scenes[E.index] = S[$];
+        S.forEach((w, $) => {
+          t.scenes[w.index] = S[$];
         }), l.splice(l.indexOf(y), 1, S);
       });
     }), l.forEach((g) => {
@@ -2417,8 +2417,8 @@ function Pi(e) {
     }), t.observeContentResize && t.contentRoot && new window.ResizeObserver(wt(() => {
       const v = l.map((y) => {
         const S = pe(y, n, r, s, d);
-        return S.forEach((E, $) => {
-          t.scenes[E.index] = S[$];
+        return S.forEach((w, $) => {
+          t.scenes[w.index] = S[$];
         }), S;
       });
       l.length = 0, l.push(...v), l.forEach((y) => {
@@ -2428,8 +2428,8 @@ function Pi(e) {
       r = bt(n, s);
       const g = l.map((v) => {
         const y = pe(v, n, r, s, d);
-        return y.forEach((S, E) => {
-          t.scenes[S.index] = y[E];
+        return y.forEach((S, w) => {
+          t.scenes[S.index] = y[w];
         }), y;
       });
       l.length = 0, l.push(...g), l.forEach((v) => {
@@ -2459,7 +2459,7 @@ function Pi(e) {
     if (m !== o) {
       for (let y of t.scenes)
         if (!y.disabled) {
-          const { start: S, end: E, duration: $ } = y, b = Mi(m, S, E, $);
+          const { start: S, end: w, duration: $ } = y, b = Oi(m, S, w, $);
           y.effect(y, b, v);
         }
       o = m;
@@ -3126,9 +3126,9 @@ function Er(e, t, n, s, { targetController: i, selectorCondition: r, animation: 
   if (!c)
     return;
   const h = c, p = new AbortController();
-  function m(y, S, E) {
+  function m(y, S, w) {
     const $ = mr(S, e, h);
-    y.addEventListener(S, $, { ...E, signal: p.signal });
+    y.addEventListener(S, $, { ...w, signal: p.signal });
   }
   const v = { source: e, target: t, cleanup: () => {
     p.abort(), l?.();
@@ -3138,8 +3138,8 @@ function Er(e, t, n, s, { targetController: i, selectorCondition: r, animation: 
     y.forEach((b) => {
       b === "focusin" && (e.tabIndex = 0), m(e, b, { passive: !0, once: d });
     });
-    const E = !n.stateAction || n.stateAction === "toggle";
-    (u ? E : n.triggerType !== "once") && S.forEach((b) => {
+    const w = !n.stateAction || n.stateAction === "toggle";
+    (u ? w : n.triggerType !== "once") && S.forEach((b) => {
       if (b === "focusout") {
         m(e, b, { once: d });
         return;
@@ -3208,7 +3208,7 @@ const j = {
 function Sr(e) {
   return e.replace(/\[[^\]]+]/g, "[]");
 }
-class w {
+class E {
   static defineInteractElement;
   dataCache;
   addedInteractions;
@@ -3224,6 +3224,7 @@ class w {
   static elementSequenceMap = /* @__PURE__ */ new WeakMap();
   static plugins = /* @__PURE__ */ new Map();
   static pluginDefers = /* @__PURE__ */ new Map();
+  static pluginSchemas = /* @__PURE__ */ new Map();
   /** Released defer names: `name` (every key) or `name::key` (a single key). */
   static _released = /* @__PURE__ */ new Set();
   constructor() {
@@ -3232,16 +3233,16 @@ class w {
   init(t, n) {
     if (typeof window > "u" || !window.customElements)
       return;
-    const s = n?.useCustomElement ?? !!w.defineInteractElement;
+    const s = n?.useCustomElement ?? !!E.defineInteractElement;
     this.dataCache = Ir(t, s, {
       configIndex: n?.configIndex,
-      forceReducedMotion: n?.forceReducedMotion ?? w.forceReducedMotion,
-      reducedMotionPolicy: n?.reducedMotionPolicy ?? w.reducedMotionPolicy
+      forceReducedMotion: n?.forceReducedMotion ?? E.forceReducedMotion,
+      reducedMotionPolicy: n?.reducedMotionPolicy ?? E.reducedMotionPolicy
     });
-    const i = w.defineInteractElement?.();
+    const i = E.defineInteractElement?.();
     s && i === !1 ? document.querySelectorAll("interact-element").forEach((r) => {
       r.connect();
-    }) : w.controllerCache.forEach(
+    }) : E.controllerCache.forEach(
       (r, o) => r.connect(o)
     );
   }
@@ -3250,14 +3251,14 @@ class w {
       n.disconnect({ removeFromCache: t });
     for (const [, n] of this.mediaQueryListeners.entries())
       n.mql.removeEventListener("change", n.handler);
-    this.mediaQueryListeners.clear(), this.addedInteractions = {}, this.listInteractionsCache = {}, this.controllers.clear(), this.dataCache = { effects: {}, sequences: {}, conditions: {}, interactions: {} }, w.instances.splice(w.instances.indexOf(this), 1);
+    this.mediaQueryListeners.clear(), this.addedInteractions = {}, this.listInteractionsCache = {}, this.controllers.clear(), this.dataCache = { effects: {}, sequences: {}, conditions: {}, interactions: {} }, E.instances.splice(E.instances.indexOf(this), 1);
   }
   setController(t, n) {
-    this.controllers.add(n), w.setController(t, n);
+    this.controllers.add(n), E.setController(t, n);
   }
   deleteController(t, n = !1) {
-    const s = w.controllerCache.get(t);
-    this.clearInteractionStateForKey(t), this.clearMediaQueryListenersForKey(t), s && n && (this.controllers.delete(s), w.deleteController(t));
+    const s = E.controllerCache.get(t);
+    this.clearInteractionStateForKey(t), this.clearMediaQueryListenersForKey(t), s && n && (this.controllers.delete(s), E.deleteController(t));
   }
   has(t) {
     return !!this.get(t);
@@ -3276,8 +3277,8 @@ class w {
       delete this.addedInteractions[r];
     });
     const s = `${t}::seq::`;
-    for (const i of w.sequenceCache.keys())
-      i.startsWith(s) && (w.sequenceCache.delete(i), delete this.addedInteractions[i]);
+    for (const i of E.sequenceCache.keys())
+      i.startsWith(s) && (E.sequenceCache.delete(i), delete this.addedInteractions[i]);
   }
   setupMediaQueryListener(t, n, s, i) {
     this.mediaQueryListeners.has(t) || (n.addEventListener("change", i), this.mediaQueryListeners.set(t, {
@@ -3287,13 +3288,13 @@ class w {
     }));
   }
   static create(t, n) {
-    const s = new w();
-    return w.instances.push(s), s.init(t, n), s;
+    const s = new E();
+    return E.instances.push(s), s.init(t, n), s;
   }
   static destroy() {
-    w.controllerCache.forEach((t) => {
+    E.controllerCache.forEach((t) => {
       t.disconnect();
-    }), w.instances.length = 0, w.controllerCache.clear(), w.sequenceCache.clear(), w.elementSequenceMap = /* @__PURE__ */ new WeakMap(), w._released.clear();
+    }), E.instances.length = 0, E.controllerCache.clear(), E.sequenceCache.clear(), E.elementSequenceMap = /* @__PURE__ */ new WeakMap(), E._released.clear();
   }
   static setup(t) {
     t.scrollOptionsGetter && j.viewProgress.registerOptionsGetter?.(
@@ -3302,19 +3303,19 @@ class w {
       t.pointerOptionsGetter
     ), t.viewEnter && j.viewEnter.setOptions(
       t.viewEnter
-    ), t.allowA11yTriggers !== void 0 && (w.allowA11yTriggers = t.allowA11yTriggers), t.forceReducedMotion !== void 0 && (w.forceReducedMotion = t.forceReducedMotion), t.reducedMotionPolicy !== void 0 && (w.reducedMotionPolicy = t.reducedMotionPolicy);
+    ), t.allowA11yTriggers !== void 0 && (E.allowA11yTriggers = t.allowA11yTriggers), t.forceReducedMotion !== void 0 && (E.forceReducedMotion = t.forceReducedMotion), t.reducedMotionPolicy !== void 0 && (E.reducedMotionPolicy = t.reducedMotionPolicy);
   }
   static getInstance(t) {
-    return w.instances.find((n) => n.has(t));
+    return E.instances.find((n) => n.has(t));
   }
   static getController(t) {
-    return t ? w.controllerCache.get(t) : void 0;
+    return t ? E.controllerCache.get(t) : void 0;
   }
   static setController(t, n) {
-    w.controllerCache.set(t, n);
+    E.controllerCache.set(t, n);
   }
   static deleteController(t) {
-    w.controllerCache.delete(t);
+    E.controllerCache.delete(t);
   }
   static registerEffects = hs;
   static getRegisteredEffect = Je;
@@ -3325,64 +3326,76 @@ class w {
    *
    * With `options.defer`, the plugin — and every interaction carrying its field, on itself or on
    * one of its effects or sequences — is deferred until each named event is released via `Interact.ready()`.
+   *
+   * The schema of the plugin's value — `options.schema`, else the plugin's own `schema` — is kept
+   * for static validation (see `getPluginSchema()`); Interact itself never reads it.
    */
   static use(t, n, s) {
-    w.plugins.set(t, n);
-    const i = s?.defer;
-    i && i.length ? w.pluginDefers.set(t, Array.isArray(i) ? i : [i]) : w.pluginDefers.delete(t);
+    E.plugins.set(t, n);
+    const i = s?.schema ?? n.schema;
+    i ? E.pluginSchemas.set(t, i) : E.pluginSchemas.delete(t);
+    const r = s?.defer;
+    r && r.length ? E.pluginDefers.set(t, Array.isArray(r) ? r : [r]) : E.pluginDefers.delete(t);
   }
   /**
    * Releases a defer name — for every key, or only for `key` — and applies everything that was
    * deferred on it (see the `defer` option of `Interact.use()`).
    */
   static ready(t, n) {
-    w._released.add(n ? `${t}::${n}` : t), n ? w.controllerCache.get(n)?.resume() : w.controllerCache.forEach((s) => s.resume());
+    E._released.add(n ? `${t}::${n}` : t), n ? E.controllerCache.get(n)?.resume() : E.controllerCache.forEach((s) => s.resume());
   }
   static _isPluginReleased(t, n) {
-    const s = w.pluginDefers.get(t);
+    const s = E.pluginDefers.get(t);
     return s ? s.every(
-      (i) => w._released.has(i) || w._released.has(`${i}::${n}`)
+      (i) => E._released.has(i) || E._released.has(`${i}::${n}`)
     ) : !0;
   }
   static getPlugin(t) {
-    return w.plugins.get(t);
+    return E.plugins.get(t);
+  }
+  /**
+   * The JSON Schema of the `$<name>` value of the plugin registered under `name`, if it has one —
+   * read by `@wix/interact-validate` to validate plugin values.
+   */
+  static getPluginSchema(t) {
+    return E.pluginSchemas.get(t);
   }
   static getPluginsNames() {
-    return new Set(w.plugins.keys());
+    return new Set(E.plugins.keys());
   }
   static getSequence(t, n, s) {
-    const i = w.sequenceCache.get(t);
+    const i = E.sequenceCache.get(t);
     if (i) return i;
     const r = Ss(n, s);
-    return w.sequenceCache.set(t, r), w._registerSequenceElements(s, r), r;
+    return E.sequenceCache.set(t, r), E._registerSequenceElements(s, r), r;
   }
   static addToSequence(t, n, s) {
-    const i = w.sequenceCache.get(t);
+    const i = E.sequenceCache.get(t);
     if (!i) return !1;
     const o = Wt(n).map((a, u) => ({
       index: s[u] ?? i.animationGroups.length,
       group: a
     }));
-    return i.addGroups(o), w._registerSequenceElements(n, i), !0;
+    return i.addGroups(o), E._registerSequenceElements(n, i), !0;
   }
   static _registerSequenceElements(t, n) {
     for (const { target: s } of t) {
       const i = Array.isArray(s) ? s : s instanceof HTMLElement ? [s] : [];
       for (const r of i) {
-        let o = w.elementSequenceMap.get(r);
-        o || (o = /* @__PURE__ */ new Set(), w.elementSequenceMap.set(r, o)), o.add(n);
+        let o = E.elementSequenceMap.get(r);
+        o || (o = /* @__PURE__ */ new Set(), E.elementSequenceMap.set(r, o)), o.add(n);
       }
     }
   }
   static removeFromSequences(t) {
     for (const n of t) {
-      const s = w.elementSequenceMap.get(n);
+      const s = E.elementSequenceMap.get(n);
       if (s) {
         for (const i of s)
           i.removeGroups(
             (r) => r.animations.some((o) => o.effect?.target === n)
           );
-        w.elementSequenceMap.delete(n);
+        E.elementSequenceMap.delete(n);
       }
     }
   }
@@ -3400,7 +3413,7 @@ function D(e, {
     return e.selector;
   return s ? t ? "> :first-child" : ":scope > :first-child" : "";
 }
-function Ot(e) {
+function Mt(e) {
   return "sequenceId" in e && !("effects" in e);
 }
 function Ne(e, t) {
@@ -3433,19 +3446,19 @@ function Ir(e, t, n) {
     Ne(a, l);
     const g = h ? Array.from(h) : [];
     g.reverse();
-    const v = p?.map((E, $) => {
-      if (Ot(E)) {
-        const I = r[E.sequenceId];
-        return I ? { ...I, ...E } : (console.warn(`Interact: Sequence "${E.sequenceId}" not found in config`), E);
+    const v = p?.map((w, $) => {
+      if (Mt(w)) {
+        const I = r[w.sequenceId];
+        return I ? { ...I, ...w } : (console.warn(`Interact: Sequence "${w.sequenceId}" not found in config`), w);
       }
-      const b = E;
+      const b = w;
       return b.sequenceId || (b.sequenceId = te("seq", [c, $], s)), b;
     }), y = {
       ...m,
       effects: g.length > 0 ? g : void 0,
       sequences: v?.map(
-        (E, $) => $r(
-          E,
+        (w, $) => $r(
+          w,
           (b) => Ie(c, b, $),
           u
         )
@@ -3455,42 +3468,42 @@ function Ir(e, t, n) {
       D(y, { useFirstChild: t })
     );
     const S = y.listContainer;
-    g.forEach((E, $) => {
-      const b = E.effectId ? i[E.effectId] : void 0;
-      let I = E.key || b?.key;
+    g.forEach((w, $) => {
+      const b = w.effectId ? i[w.effectId] : void 0;
+      let I = w.key || b?.key;
       const T = g.length - 1 - $;
-      E.effectId || (E.effectId = te(
+      w.effectId || (w.effectId = te(
         "eff",
         [c, T],
         s
       ));
-      const M = u.get(Ie(c, T));
-      if (M && (E.suffix = M), I = I || l, E.key = I, S && E.listContainer && (I !== l || E.listContainer !== S))
+      const O = u.get(Ie(c, T));
+      if (O && (w.suffix = O), I = I || l, w.key = I, S && w.listContainer && (I !== l || w.listContainer !== S))
         return;
-      const C = B({ ...b, ...E, key: I }), _ = `${l}::${C}::${d}`;
-      if (E.interactionId = _, a[l].interactionIds.add(_), I === l)
+      const C = B({ ...b, ...w, key: I }), _ = `${l}::${C}::${d}`;
+      if (w.interactionId = _, a[l].interactionIds.add(_), I === l)
         return;
-      const O = Ne(a, I);
-      O.effects[_] || (O.effects[_] = [], O.interactionIds.add(_)), O.effects[_].push({ ...m, effect: E, owner: y }), O.selectors.add(D(E, { useFirstChild: t }));
-    }), v?.forEach((E) => {
-      if (!E || Ot(E)) return;
-      const $ = E, b = $.sequenceId;
-      $.effects.forEach((T, M) => {
-        T.effectId || (T.effectId = `eff-${b}-${M}`);
+      const M = Ne(a, I);
+      M.effects[_] || (M.effects[_] = [], M.interactionIds.add(_)), M.effects[_].push({ ...m, effect: w, owner: y }), M.selectors.add(D(w, { useFirstChild: t }));
+    }), v?.forEach((w) => {
+      if (!w || Mt(w)) return;
+      const $ = w, b = $.sequenceId;
+      $.effects.forEach((T, O) => {
+        T.effectId || (T.effectId = `eff-${b}-${O}`);
         let C = T.key;
         if (!C && T.effectId) {
-          const O = i[T.effectId];
-          O && (C = O.key);
+          const M = i[T.effectId];
+          M && (C = M.key);
         }
         C = C || l;
         const _ = D(T, { useFirstChild: t });
         if (_ && a[l].selectors.add(_), C !== l) {
-          const O = Ne(a, C), P = `${C}::seq::${b}::${d}`;
-          O.sequences[P] || (O.sequences[P] = [], O.interactionIds.add(P)), O.sequences[P].push({
+          const M = Ne(a, C), P = `${C}::seq::${b}::${d}`;
+          M.sequences[P] || (M.sequences[P] = [], M.interactionIds.add(P)), M.sequences[P].push({
             ...m,
             sequence: $,
             owner: y
-          }), O.selectors.add(_);
+          }), M.selectors.add(_);
         }
       });
     });
@@ -3503,13 +3516,13 @@ function Ir(e, t, n) {
     interactions: a
   };
 }
-const Oe = /* @__PURE__ */ new WeakMap();
+const Me = /* @__PURE__ */ new WeakMap();
 function it(e) {
   return e !== null && (typeof e == "object" || typeof e == "function") && typeof e.then == "function";
 }
 function rt(e, t) {
-  for (const n of w.getPluginsNames())
-    if (`${Qe}${n}` in t && !w._isPluginReleased(n, e))
+  for (const n of E.getPluginsNames())
+    if (`${Qe}${n}` in t && !E._isPluginReleased(n, e))
       return !0;
   return !1;
 }
@@ -3517,7 +3530,7 @@ function K(e, t, n, s, i, r = !0) {
   if (rt(s, n))
     return !1;
   const o = [];
-  for (const a of w.getPluginsNames()) {
+  for (const a of E.getPluginsNames()) {
     const u = `${Qe}${a}`;
     if (!(u in n))
       continue;
@@ -3531,7 +3544,7 @@ function K(e, t, n, s, i, r = !0) {
     if (!r)
       continue;
     c && e._appliedPlugins.set(f, !0);
-    const h = w.getPlugin(a)(f, { root: t, key: s, scope: i, config: n });
+    const h = E.getPlugin(a)(f, { root: t, key: s, scope: i, config: n });
     if (it(h)) {
       const p = e._connectId, m = Promise.resolve(h).then(
         (g) => {
@@ -3556,9 +3569,9 @@ function K(e, t, n, s, i, r = !0) {
 }
 function X(e, t, n, s, i, r) {
   if (it(e)) {
-    const c = s._connectId, l = t._connectId, d = Oe.get(t);
+    const c = s._connectId, l = t._connectId, d = Me.get(t);
     e.then(() => {
-      s.connected && s._connectId === c && t._connectId === l && Oe.get(t) === d && t.resume();
+      s.connected && s._connectId === c && t._connectId === l && Me.get(t) === d && t.resume();
     });
   }
   const o = j[n.trigger], a = o?.latch;
@@ -3594,7 +3607,7 @@ function ae(e, t, n, s = !0) {
   }
   return n ? t.firstElementChild : t;
 }
-function Me(e, t) {
+function Oe(e, t) {
   return t.map((n) => e.selector ? n.querySelector(e.selector) : n).filter(Boolean);
 }
 function qe(e, t, n, s = {}) {
@@ -3616,15 +3629,15 @@ function qe(e, t, n, s = {}) {
 }
 function hn(e, t, n, s, i, r, o, a) {
   return [
-    o ? Me(e, o) : ae(e, n, s),
-    a ? Me(t, a) : ae(t, i, r)
+    o ? Oe(e, o) : ae(e, n, s),
+    a ? Oe(t, a) : ae(t, i, r)
   ];
 }
 function mn(e, t, n, s, i, r, o, a) {
   const u = Array.isArray(s), f = Array.isArray(i);
   u ? s.forEach((c, l) => {
     const d = f ? i[l] : i;
-    d && Mt(
+    d && Ot(
       e,
       c,
       t.trigger,
@@ -3636,7 +3649,7 @@ function mn(e, t, n, s, i, r, o, a) {
       a
     );
   }) : (f ? i : [i]).forEach((l) => {
-    Mt(
+    Ot(
       e,
       s,
       t.trigger,
@@ -3675,11 +3688,11 @@ function _r(e, t, n, s, i) {
       r[d] = !0;
       const p = l && R(l, e);
       let m;
-      p ? (m = w.getController(p), m && h.listContainer && m.watchChildList(h.listContainer)) : m = t, o.push({ interactionId: d, effectOptions: h, target: p, targetController: m });
+      p ? (m = E.getController(p), m && h.listContainer && m.watchChildList(h.listContainer)) : m = t, o.push({ interactionId: d, effectOptions: h, target: p, targetController: m });
     }
   }), o;
 }
-function Or(e, t, n, s, i) {
+function Mr(e, t, n, s, i) {
   const r = [];
   return s.sequences?.forEach((o) => {
     let a;
@@ -3710,8 +3723,8 @@ function Or(e, t, n, s, i) {
     r.push({ sequenceConfig: a, cacheKey: f, listElements: l, effects: c });
   }), r;
 }
-function Mr(e, t, n, s, i) {
-  const r = _r(e, t, n, s, i), o = Or(e, t, n, s, i);
+function Or(e, t, n, s, i) {
+  const r = _r(e, t, n, s, i), o = Mr(e, t, n, s, i);
   if (r.some(
     ({ effectOptions: l, target: d }) => rt(d || s.key, l)
   ) || o.some((l) => vn(l.effects, e)))
@@ -3737,7 +3750,7 @@ function Mr(e, t, n, s, i) {
   };
 }
 function at(e, t, n, s, i, r = t) {
-  const o = Mr(
+  const o = Or(
     e,
     t,
     n,
@@ -3831,7 +3844,7 @@ function yn(e, t, n) {
   for (const { effectOptions: i, target: r } of e) {
     let o;
     if (r) {
-      if (o = w.getController(r), !o) return null;
+      if (o = E.getController(r), !o) return null;
     } else
       o = n;
     const a = r || t, u = K(
@@ -3850,7 +3863,7 @@ function En(e, t) {
   let s = !1;
   for (const { effectOptions: i, targetController: r, resolvedTargetKey: o } of e) {
     let a;
-    if (t && o === t.controllerKey && i.listContainer === t.listContainer ? (a = Me(i, t.elements), a.length > 0 && (s = !0)) : a = ae(
+    if (t && o === t.controllerKey && i.listContainer === t.listContainer ? (a = Oe(i, t.elements), a.length > 0 && (s = !0)) : a = ae(
       i,
       r.element,
       r.useFirstChild
@@ -3861,7 +3874,7 @@ function En(e, t) {
   return t && !s ? null : n.length > 0 ? n : null;
 }
 function wn(e, t, n) {
-  const s = n ? Me(e, n) : ae(e, t.element, t.useFirstChild);
+  const s = n ? Oe(e, n) : ae(e, t.element, t.useFirstChild);
   return Array.isArray(s) && s.length === 0 ? null : s;
 }
 function Ar(e, t, n, s, i) {
@@ -3874,7 +3887,7 @@ function Ar(e, t, n, s, i) {
       {
         selectorCondition: i,
         animation: s,
-        allowA11yTriggers: w.allowA11yTriggers
+        allowA11yTriggers: E.allowA11yTriggers
       }
     );
   });
@@ -3895,9 +3908,9 @@ function kr(e, t, n, s, i) {
     const c = t.addedInteractions[o] ? i : void 0;
     if (c) {
       const p = Sn(e, n.listContainer, c);
-      w.addToSequence(o, f, p);
+      E.addToSequence(o, f, p);
     }
-    const l = w.getSequence(
+    const l = E.getSequence(
       o,
       Cr(r, n, t),
       f
@@ -3934,7 +3947,7 @@ function qr(e, t, n, s, i) {
       );
       if (d && !d.matches)
         return !1;
-      const h = l.key && R(l.key, e), p = w.getController(h);
+      const h = l.key && R(l.key, e), p = E.getController(h);
       if (!p)
         return !0;
       const m = f.sequenceId || ie(), g = R(`${h}::seq::${m}`, h);
@@ -3959,14 +3972,14 @@ function qr(e, t, n, s, i) {
       const y = vn(v, h) ? null : yn(v, h, p), S = y ? ot(...y.map(($) => $.readiness)) : !1;
       if (S !== !0)
         return X(S, t, l, p, !0), !0;
-      const E = En(y, {
+      const w = En(y, {
         controllerKey: e,
         listContainer: s,
         elements: i
       });
-      if (E) {
+      if (w) {
         const $ = Sn(t, s, i);
-        w.addToSequence(g, E, $);
+        E.addToSequence(g, w, $);
       }
       return !0;
     });
@@ -3992,7 +4005,7 @@ function $n(e, t, n, s, i) {
       };
       if (s && S.listContainer !== s)
         return !1;
-      const E = qe(
+      const w = qe(
         S,
         n,
         {
@@ -4004,8 +4017,8 @@ function $n(e, t, n, s, i) {
         },
         { policy: m.reducedMotionPolicy }
       );
-      if (E) {
-        const $ = m.key && R(m.key, e), b = w.getController($);
+      if (w) {
+        const $ = m.key && R(m.key, e), b = E.getController($);
         if (!b)
           return !0;
         const I = R(c, $) === l;
@@ -4022,16 +4035,16 @@ function $n(e, t, n, s, i) {
         const T = K(
           t,
           t.element,
-          E,
+          w,
           e,
           "effect"
         );
         if (T !== !0)
           return X(T, t, m, b, !0), !0;
-        E.listContainer && t.watchChildList(E.listContainer);
-        const [M, C] = hn(
+        w.listContainer && t.watchChildList(w.listContainer);
+        const [O, C] = hn(
           m,
-          E,
+          w,
           b.element,
           b.useFirstChild,
           t.element,
@@ -4039,18 +4052,18 @@ function $n(e, t, n, s, i) {
           void 0,
           i
         );
-        if (!M || !C)
+        if (!O || !C)
           return !0;
         I || (n.addedInteractions[l] = !0);
         const _ = U(
-          E.conditions || [],
+          w.conditions || [],
           n.dataCache.conditions
         );
         return u.push([
           e,
           m,
-          E,
-          M,
+          w,
+          O,
           C,
           _,
           t.useFirstChild,
@@ -4065,7 +4078,7 @@ function $n(e, t, n, s, i) {
   const f = Object.keys(r?.sequences || {}).length > 0;
   return a.length > 0 || f;
 }
-function Mt(e, t, n, s, i, r, o, a, u) {
+function Ot(e, t, n, s, i, r, o, a, u) {
   let f;
   if (Vt(i)) {
     const l = {
@@ -4080,17 +4093,17 @@ function Mt(e, t, n, s, i, r, o, a, u) {
       }),
       selectorCondition: o
     };
-    if (f = w.getController(e), !f)
+    if (f = E.getController(e), !f)
       return;
     f.renderStyle(Ts(l));
   }
   let c;
   if (n === "animationEnd") {
-    const l = r.effectId, d = u ? w.getInstance(u) : void 0, h = d?.dataCache.effects[l], p = h && qe(h, d, {
+    const l = r.effectId, d = u ? E.getInstance(u) : void 0, h = d?.dataCache.effects[l], p = h && qe(h, d, {
       id: `${u}::animationEnd::${l}`,
       key: u,
       onUpdate: () => {
-        w.getController(u)?.update();
+        E.getController(u)?.update();
       }
     });
     p && (c = x(p));
@@ -4098,16 +4111,16 @@ function Mt(e, t, n, s, i, r, o, a, u) {
   j[n]?.add(t, s, i, r, {
     targetController: f,
     selectorCondition: o,
-    allowA11yTriggers: w.allowA11yTriggers,
+    allowA11yTriggers: E.allowA11yTriggers,
     sourceAnimationOptions: c
   });
 }
 function Ct(e) {
-  const t = e.key, n = w.getInstance(t);
+  const t = e.key, n = E.getInstance(t);
   if (!n)
-    return w.setController(t, e), !1;
+    return E.setController(t, e), !1;
   const { triggers: s = [] } = n?.get(t) || {}, i = s.length > 0;
-  n.setController(t, e), Oe.set(e, (Oe.get(e) || 0) + 1), Tr(e), s.forEach((o, a) => {
+  n.setController(t, e), Me.set(e, (Me.get(e) || 0) + 1), Tr(e), s.forEach((o, a) => {
     const u = H(o.conditions, n.dataCache.conditions);
     if (u) {
       const f = `${t}::trigger::${a}`;
@@ -4134,7 +4147,7 @@ function Ct(e) {
   return n && (r = $n(t, e, n)), i || r;
 }
 function Rr(e, t, n) {
-  const s = e.key, i = w.getInstance(s);
+  const s = e.key, i = E.getInstance(s);
   if (i) {
     const { triggers: r = [] } = i?.get(s) || {};
     r.forEach((o, a) => {
@@ -4166,7 +4179,7 @@ function Rr(e, t, n) {
   }
 }
 function Lr(e, t = !1) {
-  const n = e.key, s = w.getInstance(n);
+  const n = e.key, s = E.getInstance(n);
   if (!s)
     return;
   const i = [...s.get(n)?.selectors.values() || []].filter(Boolean).join(",");
@@ -4178,7 +4191,7 @@ function In(e) {
   for (const n of e)
     for (const s of t)
       s.remove(n);
-  w.removeFromSequences(e);
+  E.removeFromSequences(e);
 }
 const je = "interactEffect";
 class Fr {
@@ -4287,15 +4300,15 @@ function Nr(e, t) {
   new Fr(e, t).connect();
 }
 function jr(e) {
-  const t = w.getController(e);
+  const t = E.getController(e);
   t && t.disconnect({ removeFromCache: !0 });
 }
 export {
   Fr as I,
   Ws as S,
-  w as a,
+  E as a,
   Nr as b,
   xr as g,
   jr as r
 };
-//# sourceMappingURL=index-DBDkixM0.mjs.map
+//# sourceMappingURL=index-NMnT0Bb6.mjs.map

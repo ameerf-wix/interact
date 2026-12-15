@@ -1,5 +1,5 @@
-import { I as l, a } from "../index-DBDkixM0.mjs";
-import { b as m, g, r as _ } from "../index-DBDkixM0.mjs";
+import { I as l, a } from "../index-NMnT0Bb6.mjs";
+import { b as m, g, r as _ } from "../index-NMnT0Bb6.mjs";
 function i() {
   let n = !1, s = !1;
   return class extends HTMLElement {
