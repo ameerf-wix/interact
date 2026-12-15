@@ -1,0 +1,4 @@
+import type { InteractConfig, Effect, EffectRef, Interaction, ResolvedEffect, ResolvedSequence, ResolveOptions, ResolveEffectOptions, SequenceConfig, SequenceConfigRef } from '../types';
+export declare function resolveEffectForCSS(effect: Effect | EffectRef, interaction: Interaction, config: InteractConfig, fallbackId?: string, options?: ResolveEffectOptions): ResolvedEffect | null;
+export declare function resolveSequenceForCSS(sequence: SequenceConfig | SequenceConfigRef, interaction: Interaction, config: InteractConfig, fallbackId?: string, getSlotKey?: (effectIndex: number) => string, options?: ResolveOptions): ResolvedSequence | null;
+//# sourceMappingURL=resolvers.d.ts.map

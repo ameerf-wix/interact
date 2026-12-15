@@ -1,0 +1,1 @@
+{"version":3,"file":"remove.d.ts","sourceRoot":"","sources":["../../../src/core/remove.ts"],"names":[],"mappings":"AAEA,OAAO,KAAK,EAAE,sBAAsB,EAAE,MAAM,UAAU,CAAC;AAEvD;;GAEG;AACH,wBAAgB,MAAM,CAAC,UAAU,EAAE,sBAAsB,EAAE,eAAe,GAAE,OAAe,GAAG,IAAI,CAyBjG;AAED,wBAAgB,eAAe,CAAC,QAAQ,EAAE,WAAW,EAAE,QAUtD"}
